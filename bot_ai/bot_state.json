@@ -1,0 +1,53 @@
+{
+    "logs": [
+        "[16:47:12] \u26a0\ufe0f L\u1ed7i \u0111\u1ecdc file state: Expecting value: line 1 column 1 (char 0)",
+        "[16:47:12] \u26a0\ufe0f Ph\u00e1t hi\u1ec7n Bot Thread b\u1ecb d\u1eebng. \u0110ang kh\u1edfi \u0111\u1ed9ng l\u1ea1i...",
+        "[16:47:12] Thi\u1ebft l\u1eadp \u0111\u00f2n b\u1ea9y v\u00e0 margin...",
+        "[16:47:13] \u0110ang t\u1ea3i d\u1eef li\u1ec7u l\u1ecbch s\u1eed klines...",
+        "[16:47:14] \u2705 \u0110\u00e3 k\u1ebft n\u1ed1i WebSocket & User Data Stream th\u00e0nh c\u00f4ng!",
+        "[16:47:27] \ud83d\ude80 \u0110ANG M\u1ede LONG - \u0110\u1ee3i kh\u1edbp l\u1ec7nh...",
+        "[16:47:28] \u2705 \u0110\u00c3 M\u1ede LONG | KL: 5.023 | Ph\u00ed: 4.6504 USDT",
+        "[16:47:41] \ud83d\ude80 \u0110ANG M\u1ede LONG - \u0110\u1ee3i kh\u1edbp l\u1ec7nh...",
+        "[16:47:41] \u2705 \u0110\u00c3 M\u1ede LONG | KL: 5.007 | Ph\u00ed: 4.6353 USDT"
+    ],
+    "total_trades": 0,
+    "winning_trades": 0,
+    "gross_profit": 0.0,
+    "gross_loss": 0.0,
+    "total_pnl": 0.0,
+    "entry_fee": 4.63530034,
+    "current_position": "LONG",
+    "position_amt": 5.007,
+    "entry_price": 2314.4,
+    "is_running": false,
+    "kill_switch": false,
+    "latest_indicators": {
+        "1h": {
+            "macd_t0": -0.5271916597538713,
+            "macd_t1": -1.1855338226449814,
+            "macd_t2": -1.4466976858887923,
+            "stoch_k_t0": 0.36455927210569045,
+            "stoch_k_t1": 0.2347055398088839,
+            "stoch_d_t0": 0.26144219328699997,
+            "stoch_d_t1": 0.16556364480040517
+        },
+        "6h": {
+            "macd_t0": 5.311671189256981,
+            "macd_t1": 5.144215070819001,
+            "macd_t2": 5.666413268717441,
+            "stoch_k_t0": 0.916911321255026,
+            "stoch_k_t1": 0.8879932045778246,
+            "stoch_d_t0": 0.8972955930662213,
+            "stoch_d_t1": 0.8632734942247686
+        },
+        "1w": {
+            "macd_t0": 47.658314664823706,
+            "macd_t1": 34.407742821739134,
+            "macd_t2": 9.653683478884773,
+            "stoch_k_t0": 0.84915818900538,
+            "stoch_k_t1": 0.7172520541155588,
+            "stoch_d_t0": 0.6941634734569417,
+            "stoch_d_t1": 0.5357503602900736
+        }
+    }
+}
